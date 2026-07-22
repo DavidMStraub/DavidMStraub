@@ -7,4 +7,4 @@ I’m a professor at HM Munich University of Applied Sciences. Hop over to my [p
 In my spare time, I maintain **Gramps Web**, an open-source genealogy web application. Find out more at [grampsweb.org](https://www.grampsweb.org).
 
 ## 🔗 Quick Links
-- [Lecture Slides](https://davidstraub.de/public-slides) – **for my students** – directly access my teaching materials  
+- [Teaching Materials](https://davidstraub.de/teaching-materials) – **for my students** – directly access my teaching materials  
